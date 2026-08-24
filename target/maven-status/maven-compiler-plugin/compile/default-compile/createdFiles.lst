@@ -1,0 +1,6 @@
+com\mycompany\patientcategory\Main.class
+com\mycompany\patientcategory\Bed.class
+com\mycompany\patientcategory\HospitalManager.class
+com\mycompany\patientcategory\Patient.class
+com\mycompany\patientcategory\PatientCategory.class
+com\mycompany\patientcategory\Inpatient.class
